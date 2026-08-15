@@ -1,0 +1,16 @@
+# Keil uVision build output
+Objects/
+Listings/
+*.axf
+*.hex
+*.o
+*.d
+*.lnp
+*.sct
+*.dep
+*.map
+*.build_log.htm
+*.htm
+
+# macOS
+.DS_Store
